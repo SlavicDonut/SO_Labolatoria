@@ -1,0 +1,3 @@
+C:/Users/Student/Documents/SO_Laby/SO_Labolatoria/build/CMakeFiles/SO.dir
+C:/Users/Student/Documents/SO_Laby/SO_Labolatoria/build/CMakeFiles/edit_cache.dir
+C:/Users/Student/Documents/SO_Laby/SO_Labolatoria/build/CMakeFiles/rebuild_cache.dir
