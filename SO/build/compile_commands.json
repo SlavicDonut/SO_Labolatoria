@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Users/Donut/Documents/Coding Projects/SO/build",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\gcc.exe   -g -o CMakeFiles\\SO.dir\\main.c.obj -c \"C:\\Users\\Donut\\Documents\\Coding Projects\\SO\\main.c\"",
+  "file": "C:/Users/Donut/Documents/Coding Projects/SO/main.c",
+  "output": "CMakeFiles/SO.dir/main.c.obj"
+}
+]
