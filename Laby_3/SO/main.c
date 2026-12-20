@@ -4,13 +4,45 @@
 
 #define BUFF_SIZE 1024
 
+
+LRESULT CALLBACK WndProc(HWND, UINT, WPARAM, LPARAM);
+
 int main(void) {
+
+    HINSTANCE hInstance = GetModuleHandleW(NULL);
+    int nCmdShow = SW_SHOWDEFAULT;
+
+    MSG msg;
+    HWND hwnd;
+    WNDCLASSW wc;
+
+    wc.style         = CS_HREDRAW | CS_VREDRAW;
+    wc.cbClsExtra    = 0;
+    wc.cbWndExtra    = 0;
+    wc.lpszClassName = L"Window";
+    wc.hInstance     = hInstance;
+    wc.hbrBackground = GetSysColorBrush(COLOR_3DFACE);
+    wc.lpszMenuName  = NULL;
+    wc.lpfnWndProc   = WndProc;
+    wc.hCursor       = LoadCursor(NULL, IDC_ARROW);
+    wc.hIcon         = LoadIcon(NULL, IDI_APPLICATION);
+
+    RegisterClassW(&wc);
+    hwnd = CreateWindowW(wc.lpszClassName, L"Window",
+                WS_OVERLAPPEDWINDOW | WS_VISIBLE,
+                100, 100, 350, 250, NULL, NULL, hInstance, NULL);
+
+//----------------------------------------------------------------------
+
     //bufor dla wypisania tekstu
     wchar_t buffer[BUFF_SIZE];
     int currentBufferLine = 0;
 
     //zmienna do sprawdzania wyniku operacji
     long result = 0;
+
+    //zmienne zwiazane z czasem systemowym
+    SYSTEMTIME localTime = {0};
 
     //zmienne dla nazwy aktualnego katalogu
     wchar_t directoryName[MAX_PATH];
@@ -25,8 +57,33 @@ int main(void) {
         return 1;
     }
 
-    swprintf(buffer, BUFF_SIZE, L"Current directory: %ls", directoryName);
-    MessageBoxW(NULL, buffer, L"Screen size", MB_OK | MB_ICONINFORMATION);
+    //pobieranie czasu lokalnego
+    GetLocalTime(&localTime);
 
-    return 0;
+
+
+    ShowWindow(hwnd, nCmdShow);
+
+    UpdateWindow(hwnd);
+
+    while (GetMessage(&msg, NULL, 0, 0)) {
+
+        DispatchMessage(&msg);
+    }
+
+    return (int) msg.wParam;
+}
+
+LRESULT CALLBACK WndProc(HWND hwnd, UINT msg,
+    WPARAM wParam, LPARAM lParam) {
+
+    switch(msg) {
+
+      case WM_DESTROY:
+
+          PostQuitMessage(0);
+          break;
+    }
+
+    return DefWindowProcW(hwnd, msg, wParam, lParam);
 }

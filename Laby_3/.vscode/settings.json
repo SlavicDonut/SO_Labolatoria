@@ -1,3 +1,4 @@
 {
-    "cmake.sourceDirectory": "C:/Users/Student/Documents/SO_Laby/SO_Labolatoria/SO"
+    "cmake.sourceDirectory": "${workspaceFolder}/SO",
+    "cmake.buildDirectory": "${workspaceFolder}/build"
 }

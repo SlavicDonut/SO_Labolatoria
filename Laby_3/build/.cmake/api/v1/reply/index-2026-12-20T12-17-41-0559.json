@@ -8,34 +8,34 @@
 		},
 		"paths" : 
 		{
-			"cmake" : "C:/Program Files/CMake/bin/cmake.exe",
-			"cpack" : "C:/Program Files/CMake/bin/cpack.exe",
-			"ctest" : "C:/Program Files/CMake/bin/ctest.exe",
-			"root" : "C:/Program Files/CMake/share/cmake-4.3"
+			"cmake" : "C:/Users/Student/AppData/Local/Microsoft/WinGet/Packages/Kitware.CMake_Microsoft.Winget.Source_8wekyb3d8bbwe/cmake-4.4.4-windows-x86_64/bin/cmake.exe",
+			"cpack" : "C:/Users/Student/AppData/Local/Microsoft/WinGet/Packages/Kitware.CMake_Microsoft.Winget.Source_8wekyb3d8bbwe/cmake-4.4.4-windows-x86_64/bin/cpack.exe",
+			"ctest" : "C:/Users/Student/AppData/Local/Microsoft/WinGet/Packages/Kitware.CMake_Microsoft.Winget.Source_8wekyb3d8bbwe/cmake-4.4.4-windows-x86_64/bin/ctest.exe",
+			"root" : "C:/Users/Student/AppData/Local/Microsoft/WinGet/Packages/Kitware.CMake_Microsoft.Winget.Source_8wekyb3d8bbwe/cmake-4.4.4-windows-x86_64/share/cmake-4.4"
 		},
 		"version" : 
 		{
 			"isDirty" : false,
 			"major" : 4,
-			"minor" : 3,
-			"patch" : 3,
-			"string" : "4.3.3",
+			"minor" : 4,
+			"patch" : 4,
+			"string" : "4.4.4",
 			"suffix" : ""
 		}
 	},
 	"objects" : 
 	[
 		{
-			"jsonFile" : "codemodel-v2-342fa51f18ef78993d38.json",
+			"jsonFile" : "codemodel-v2-9c67818e57fa758f5c87.json",
 			"kind" : "codemodel",
 			"version" : 
 			{
 				"major" : 2,
-				"minor" : 10
+				"minor" : 11
 			}
 		},
 		{
-			"jsonFile" : "cache-v2-a528364eacec46e78f1c.json",
+			"jsonFile" : "cache-v2-b5059ce2e9ae28649eac.json",
 			"kind" : "cache",
 			"version" : 
 			{
@@ -44,7 +44,7 @@
 			}
 		},
 		{
-			"jsonFile" : "cmakeFiles-v1-2909dea24533164c099d.json",
+			"jsonFile" : "cmakeFiles-v1-bdc602632566219eff94.json",
 			"kind" : "cmakeFiles",
 			"version" : 
 			{
@@ -53,7 +53,7 @@
 			}
 		},
 		{
-			"jsonFile" : "toolchains-v1-7085e9614c2a720e8d9b.json",
+			"jsonFile" : "toolchains-v1-6c36b541d807e4b19c75.json",
 			"kind" : "toolchains",
 			"version" : 
 			{
@@ -90,7 +90,7 @@
 				"responses" : 
 				[
 					{
-						"jsonFile" : "cache-v2-a528364eacec46e78f1c.json",
+						"jsonFile" : "cache-v2-b5059ce2e9ae28649eac.json",
 						"kind" : "cache",
 						"version" : 
 						{
@@ -99,16 +99,16 @@
 						}
 					},
 					{
-						"jsonFile" : "codemodel-v2-342fa51f18ef78993d38.json",
+						"jsonFile" : "codemodel-v2-9c67818e57fa758f5c87.json",
 						"kind" : "codemodel",
 						"version" : 
 						{
 							"major" : 2,
-							"minor" : 10
+							"minor" : 11
 						}
 					},
 					{
-						"jsonFile" : "toolchains-v1-7085e9614c2a720e8d9b.json",
+						"jsonFile" : "toolchains-v1-6c36b541d807e4b19c75.json",
 						"kind" : "toolchains",
 						"version" : 
 						{
@@ -117,7 +117,7 @@
 						}
 					},
 					{
-						"jsonFile" : "cmakeFiles-v1-2909dea24533164c099d.json",
+						"jsonFile" : "cmakeFiles-v1-bdc602632566219eff94.json",
 						"kind" : "cmakeFiles",
 						"version" : 
 						{

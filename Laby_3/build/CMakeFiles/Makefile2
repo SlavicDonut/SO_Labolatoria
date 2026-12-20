@@ -53,10 +53,10 @@ RM = C:\Users\Student\AppData\Local\Microsoft\WinGet\Packages\Kitware.CMake_Micr
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = C:\Users\Student\Documents\SO_Laby\SO_Labolatoria\SO
+CMAKE_SOURCE_DIR = C:\Users\Student\Documents\SO_Laby\SO_Labolatoria\Laby_3\SO
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = C:\Users\Student\Documents\SO_Laby\SO_Labolatoria\build
+CMAKE_BINARY_DIR = C:\Users\Student\Documents\SO_Laby\SO_Labolatoria\Laby_3\build
 
 #=============================================================================
 # Directory level rules for the build root directory
@@ -84,14 +84,14 @@ clean: CMakeFiles/SO.dir/clean
 CMakeFiles/SO.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\SO.dir\build.make CMakeFiles/SO.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\SO.dir\build.make CMakeFiles/SO.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\Student\Documents\SO_Laby\SO_Labolatoria\build\CMakeFiles --progress-num=1,2 "Built target SO"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\Student\Documents\SO_Laby\SO_Labolatoria\Laby_3\build\CMakeFiles --progress-num=1,2 "Built target SO"
 .PHONY : CMakeFiles/SO.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/SO.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\Student\Documents\SO_Laby\SO_Labolatoria\build\CMakeFiles 2
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\Student\Documents\SO_Laby\SO_Labolatoria\Laby_3\build\CMakeFiles 2
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 CMakeFiles/SO.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\Student\Documents\SO_Laby\SO_Labolatoria\build\CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\Student\Documents\SO_Laby\SO_Labolatoria\Laby_3\build\CMakeFiles 0
 .PHONY : CMakeFiles/SO.dir/rule
 
 # Convenience name for target.
@@ -101,7 +101,7 @@ SO: CMakeFiles/SO.dir/rule
 # codegen rule for target.
 CMakeFiles/SO.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\SO.dir\build.make CMakeFiles/SO.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\Student\Documents\SO_Laby\SO_Labolatoria\build\CMakeFiles --progress-num=1,2 "Finished codegen for target SO"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\Student\Documents\SO_Laby\SO_Labolatoria\Laby_3\build\CMakeFiles --progress-num=1,2 "Finished codegen for target SO"
 .PHONY : CMakeFiles/SO.dir/codegen
 
 # clean rule for target.

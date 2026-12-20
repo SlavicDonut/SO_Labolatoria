@@ -1,8 +1,8 @@
 [
 {
-  "directory": "C:/Users/Student/Documents/SO_Laby/SO_Labolatoria/build",
-  "command": "C:\\MinGW\\bin\\gcc.exe   -g -o CMakeFiles\\SO.dir\\main.c.obj -c C:\\Users\\Student\\Documents\\SO_Laby\\SO_Labolatoria\\SO\\main.c",
-  "file": "C:/Users/Student/Documents/SO_Laby/SO_Labolatoria/SO/main.c",
+  "directory": "C:/Users/Student/Documents/SO_Laby/SO_Labolatoria/Laby_3/build",
+  "command": "C:\\MinGW\\bin\\gcc.exe   -g -o CMakeFiles\\SO.dir\\main.c.obj -c C:\\Users\\Student\\Documents\\SO_Laby\\SO_Labolatoria\\Laby_3\\SO\\main.c",
+  "file": "C:/Users/Student/Documents/SO_Laby/SO_Labolatoria/Laby_3/SO/main.c",
   "output": "CMakeFiles/SO.dir/main.c.obj"
 }
 ]

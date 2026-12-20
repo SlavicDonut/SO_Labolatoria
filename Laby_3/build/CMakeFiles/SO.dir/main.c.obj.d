@@ -1,5 +1,5 @@
 CMakeFiles/SO.dir/main.c.obj: \
- C:\Users\Student\Documents\SO_Laby\SO_Labolatoria\SO\main.c \
+ C:\Users\Student\Documents\SO_Laby\SO_Labolatoria\Laby_3\SO\main.c \
  c:\mingw\include\windows.h \
  c:\mingw\lib\gcc\mingw32\6.3.0\include\stdarg.h \
  c:\mingw\include\windef.h c:\mingw\include\w32api.h \

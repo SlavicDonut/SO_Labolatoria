@@ -39,7 +39,7 @@ set(CMAKE_MAKEFILE_DEPENDS
   "C:/Users/Student/AppData/Local/Microsoft/WinGet/Packages/Kitware.CMake_Microsoft.Winget.Source_8wekyb3d8bbwe/cmake-4.4.4-windows-x86_64/share/cmake-4.4/Modules/Platform/Windows-windres.cmake"
   "C:/Users/Student/AppData/Local/Microsoft/WinGet/Packages/Kitware.CMake_Microsoft.Winget.Source_8wekyb3d8bbwe/cmake-4.4.4-windows-x86_64/share/cmake-4.4/Modules/Platform/Windows.cmake"
   "C:/Users/Student/AppData/Local/Microsoft/WinGet/Packages/Kitware.CMake_Microsoft.Winget.Source_8wekyb3d8bbwe/cmake-4.4.4-windows-x86_64/share/cmake-4.4/Modules/Platform/WindowsPaths.cmake"
-  "C:/Users/Student/Documents/SO_Laby/SO_Labolatoria/SO/CMakeLists.txt"
+  "C:/Users/Student/Documents/SO_Laby/SO_Labolatoria/Laby_3/SO/CMakeLists.txt"
   "CMakeFiles/4.4.4/CMakeCCompiler.cmake"
   "CMakeFiles/4.4.4/CMakeCXXCompiler.cmake"
   "CMakeFiles/4.4.4/CMakeRCCompiler.cmake"

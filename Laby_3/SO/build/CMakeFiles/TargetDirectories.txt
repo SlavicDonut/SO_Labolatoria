@@ -1,3 +1,0 @@
-C:/Users/Donut/Documents/Coding Projects/SO/build/CMakeFiles/SO.dir
-C:/Users/Donut/Documents/Coding Projects/SO/build/CMakeFiles/edit_cache.dir
-C:/Users/Donut/Documents/Coding Projects/SO/build/CMakeFiles/rebuild_cache.dir
